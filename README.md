@@ -7,8 +7,7 @@ A [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server built 
 ## Features
 
 - **Tools:** Expose custom functions that LLMs can invoke to perform actions or fetch live data:
-  - `tool_name_1` – [Brief description of what this tool does]
-  - `tool_name_2` – [Brief description of what this tool does]
+  
 - **Resources:** Provide read-only structured data and context endpoints (e.g., `resource://config`, `db://schema`).
 - **Prompts:** Reusable prompt templates for standardized workflows.
 - **Transport Support:** Compatible with `stdio` (for local desktop clients) and `SSE` / `streamable-http` (for remote deployments).
